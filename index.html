@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LuTech iD — Teknologi & Solusi</title>
+  <meta name="description" content="LuTech ID - Penyedia layanan teknologi dan solusi digital" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <!-- Place logo file "LuTechiD.png" in the assets folder -->
+        <img src="assets/LuTechiD.png" alt="LuTech ID logo" />
+        <div>
+          <div class="title">LuTech iD</div>
+          <div class="subtitle">Teknologi • Solusi • Inovasi</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#services">Layanan</a>
+        <a href="#contact">Kontak</a>
+        <a class="btn-primary" href="#contact">Hubungi Kami</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Solusi Digital untuk Bisnis Modern</div>
+          <h1>Membangun produk & infrastruktur digital yang handal.</h1>
+          <p>LuTech iD membantu startup dan perusahaan mempercepat transformasi digital—dari konsultasi arsitektur, pengembangan produk, hingga pengoperasian dan pemeliharaan.</p>
+
+          <div class="cta-group">
+            <a class="btn-primary" href="#contact">Minta Demo</a>
+            <a href="#services" style="align-self:center;text-decoration:none;color:var(--midnight);font-weight:600">Lihat Layanan →</a>
+          </div>
+
+          <div class="features">
+            <div class="feature">
+              <div style="font-size:28px;font-weight:800;color:var(--midnight)">01</div>
+              <h3>Pengembangan Aplikasi</h3>
+              <p>Web, mobile, dan backend yang cepat dan aman.</p>
+            </div>
+            <div class="feature">
+              <div style="font-size:28px;font-weight:800;color:var(--midnight)">02</div>
+              <h3>Cloud & DevOps</h3>
+              <p>Infrastruktur yang skalabel dan otomatis.</p>
+            </div>
+            <div class="feature">
+              <div style="font-size:28px;font-weight:800;color:var(--midnight)">03</div>
+              <h3>Keamanan & Compliance</h3>
+              <p>Audit, implementasi best-practice, dan monitoring.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card-hero">
+          <h3 style="margin:0 0 8px;font-family:Inter, sans-serif">Kontak Cepat</h3>
+          <p class="muted" style="margin:0 0 12px">Isi form singkat ini — kami akan menghubungi Anda kembali.</p>
+          <form id="leadForm" onsubmit="return false;">
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <input required name="name" placeholder="Nama" style="padding:10px;border-radius:8px;border:1px solid #e6eef8" />
+              <input required name="email" placeholder="Email" type="email" style="padding:10px;border-radius:8px;border:1px solid #e6eef8" />
+              <input name="company" placeholder="Perusahaan (opsional)" style="padding:10px;border-radius:8px;border:1px solid #e6eef8" />
+              <textarea name="message" placeholder="Pesan singkat" rows="3" style="padding:10px;border-radius:8px;border:1px solid #e6eef8"></textarea>
+              <button id="submitBtn" class="btn-primary" style="border:none;cursor:pointer">Kirim Pesan</button>
+            </div>
+          </form>
+
+          <div id="formResult" style="display:none;margin-top:12px;padding:10px;border-radius:8px;background:#eef9f9;color:#044;">Pesan terkirim. Terima kasih!</div>
+        </aside>
+      </section>
+
+      <section id="about" class="about">
+        <div class="text">
+          <h2 style="font-family:Inter, sans-serif;font-weight:700;margin:0 0 12px;color:var(--midnight)">Tentang LuTech iD</h2>
+          <p class="muted">LuTech iD berdiri untuk membantu organisasi memanfaatkan teknologi modern. Tim kami berfokus pada engineering berkualitas, arsitektur yang tahan uji, dan solusi yang dapat dioperasikan.</p>
+
+          <ul style="margin-top:14px;color:#244">
+            <li>Tim berpengalaman di web & mobile</li>
+            <li>Agile development dan best-practice</li>
+            <li>Fokus pada keamanan, performa, dan biaya</li>
+          </ul>
+        </div>
+        <div class="mock">Contoh Produk & Dashboard</div>
+      </section>
+
+      <section id="services">
+        <h2 style="font-family:Inter, sans-serif;color:var(--midnight)">Layanan Kami</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px">
+          <div style="padding:18px;background:white;border-radius:10px;box-shadow:0 6px 18px rgba(11,61,145,0.04)">
+            <strong>Custom Software</strong>
+            <p class="muted">Aplikasi sesuai kebutuhan bisnis.</p>
+          </div>
+          <div style="padding:18px;background:white;border-radius:10px;box-shadow:0 6px 18px rgba(11,61,145,0.04)">
+            <strong>Cloud Migration</strong>
+            <p class="muted">Rencana dan eksekusi migrasi cloud.</p>
+          </div>
+          <div style="padding:18px;background:white;border-radius:10px;box-shadow:0 6px 18px rgba(11,61,145,0.04)">
+            <strong>Support & SLA</strong>
+            <p class="muted">Monitoring dan dukungan operasional.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="contact">
+      <div class="footer-grid">
+        <div>
+          <div style="font-weight:700;color:var(--midnight)">LuTech iD</div>
+          <div class="muted">Jl.Banjar-Manonjaya Desa Beber, Kec. Cimaragas, Kab. Ciamis, Jawa Barat 46381</div>
+        </div>
+        <div style="text-align:right">
+          <div class="muted">Email: hello@lutechid.example</div>
+          <div class="muted">Telepon: +62 812-3456-7890</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
